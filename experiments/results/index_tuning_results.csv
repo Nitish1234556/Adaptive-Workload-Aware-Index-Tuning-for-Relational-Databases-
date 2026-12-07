@@ -1,0 +1,5 @@
+experiment,configuration,query_count,index_count,storage_mb,execution_time,plan_cost,improvement_percent,workload_drift_percent
+Initial workload,Before indexes,50,0,0.0,5953.818,243434.70000000007,0.0,0.0
+Initial workload,After recommended indexes,50,14,29.59375,2859.375,128395.84999999996,51.9740946061838,0.0
+Adapted workload,Before indexes,30,0,0.0,2005.59,148165.74999999997,0.0,73.01587301587303
+Adapted workload,After recommended indexes,30,14,29.59375,1059.6010000000003,62283.530000000006,47.16761651184937,73.01587301587303
